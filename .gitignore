@@ -1,0 +1,8 @@
+*.bak
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+node_modules/
+__pycache__/
